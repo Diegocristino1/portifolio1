@@ -1,0 +1,32 @@
+[
+  {
+    "number": "01",
+    "name": "Nimbo",
+    "type": "Fintech · Dashboard",
+    "description": "Uma visão mais clara do dinheiro. Reuni dados de várias contas em uma experiência simples, rápida e sem ruído.",
+    "stack": ["React", "Node.js", "PostgreSQL"],
+    "theme": "nimbo",
+    "symbol": "↗",
+    "url": "https://github.com/"
+  },
+  {
+    "number": "02",
+    "name": "Verdejar",
+    "type": "E-commerce · Plataforma",
+    "description": "Do pequeno produtor até a sua porta. Uma loja digital que aproxima pessoas de quem cultiva com cuidado.",
+    "stack": ["Next.js", "TypeScript", "Stripe"],
+    "theme": "verdejar",
+    "symbol": "✳",
+    "url": "https://github.com/"
+  },
+  {
+    "number": "03",
+    "name": "Sinal",
+    "type": "SaaS · Colaboração",
+    "description": "Menos abas, mais ideias. Um espaço compartilhado para times organizarem projetos e acompanharem o que importa.",
+    "stack": ["React", "Express", "WebSockets"],
+    "theme": "sinal",
+    "symbol": "◎",
+    "url": "https://github.com/"
+  }
+]
